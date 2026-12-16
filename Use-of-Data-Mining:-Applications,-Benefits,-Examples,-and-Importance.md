@@ -7,7 +7,7 @@ Organizations generate enormous amounts of data through customer transactions, w
 
 Data Mining is widely used in business, healthcare, banking, education, marketing, telecommunications, and scientific research. It helps organizations understand customer behavior, detect fraud, predict trends, improve services, and solve complex problems.
 
-In this article, we will explore the [use of data mining] (https://www.tpointtech.com/use-of-data-mining), its major applications, examples, benefits, and importance in different industries.
+In this article, we will explore the [use of data mining](https://www.tpointtech.com/use-of-data-mining), its major applications, examples, benefits, and importance in different industries.
 
 What is Data Mining?
 
